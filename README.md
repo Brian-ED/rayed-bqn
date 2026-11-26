@@ -49,6 +49,8 @@ You can submit however many issues as you'd like, I see them as a TODO list.
 
 You can make pull requests if you'd like, though be sure to discuss with me for any features you add to make sure you didn't put in wasted effort. If it's mentioned in a github-issue and isn't taken do make sure you say you're working on it. Also say when you've stopped working on it, and share the roadblocks and progress, so someone can continue where you left off.
 
+No AI/LLM contributions. No AI/LLM is good at BQN yet, but even for when one eventually is, they still wouldn't be accepted. The rationale is that Rayed BQN is currently "pure", and will be kept that way as some users would mind using a library with AI generated source code or documentation.
+
 # Credits
 
 Lots of thanks to [@dzaima](https://github.com/dzaima) for helping with FFI.
